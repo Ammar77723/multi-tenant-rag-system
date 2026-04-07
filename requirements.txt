@@ -1,0 +1,14 @@
+# requirements.txt
+chromadb==0.5.5
+sentence-transformers==3.0.1
+groq
+google-generativeai
+python-dotenv
+pyyaml
+pydantic>=2.6.0,<3
+tqdm
+tabulate
+pytest
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-groq>=0.0.1
